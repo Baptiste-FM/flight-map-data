@@ -1,0 +1,7 @@
+osm/
+out/
+data/
+__pycache__/
+*.jar
+*.pbf
+*.mbtiles
